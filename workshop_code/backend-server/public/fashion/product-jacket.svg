@@ -1,0 +1,15 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='1200' viewBox='0 0 900 1200'>
+    <defs>
+      <linearGradient id='g' x1='0' x2='1' y1='0' y2='1'><stop stop-color='#DBEAFE'/><stop offset='1' stop-color='#FECACA'/></linearGradient>
+      <filter id='shadow' x='-20%' y='-20%' width='140%' height='140%'><feDropShadow dx='0' dy='24' stdDeviation='28' flood-color='#111827' flood-opacity='.18'/></filter>
+    </defs>
+    <rect width='900' height='1200' fill='url(#g)'/>
+    <circle cx='130' cy='120' r='120' fill='white' opacity='.22'/><circle cx='820' cy='1060' r='190' fill='white' opacity='.18'/>
+    <g filter='url(#shadow)'>
+        <path d='M300 285 L390 225 L450 300 L510 225 L600 285 L555 780 H345 Z' fill='white' stroke='#111827' stroke-width='8' stroke-linejoin='round'/>
+        <path d='M450 300 V780 M390 225 L450 360 L510 225 M360 410 H430 M470 410 H540' fill='none' stroke='#111827' stroke-width='6' opacity='.45'/>
+        </g>
+    <text x='80' y='970' fill='#111827' font-family='Arial, sans-serif' font-size='62' font-weight='800'>ÁO KHOÁC</text>
+    <text x='80' y='1045' fill='#374151' font-family='Arial, sans-serif' font-size='31' font-weight='600'>Chống nắng nhẹ</text>
+    <text x='80' y='1115' fill='#111827' font-family='Arial, sans-serif' font-size='26' font-weight='700' letter-spacing='6'>FASHION HOUSE</text>
+  </svg>

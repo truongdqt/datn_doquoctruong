@@ -1,0 +1,43 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "server": "nodemon server.js",
+    "dev": "nodemon server.js",
+    "seed:admin": "node scripts/seedAdmin.js",
+    "seed:shipping": "node scripts/seedShippingFees.js",
+    "seed:user": "node scripts/seedUser.js",
+    "seed:data": "node scripts/seedDemoData.js",
+    "seed:all": "node scripts/seedDemoData.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.9.0",
+    "bcrypt": "^5.1.1",
+    "body-parser": "^1.20.2",
+    "cloudinary": "^1.41.0",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^4.18.2",
+    "express-validator": "^7.2.1",
+    "form-data": "^4.0.2",
+    "formidable": "^2.1.1",
+    "jsonwebtoken": "^9.0.2",
+    "mailgun.js": "^12.0.1",
+    "moment": "^2.29.4",
+    "mongoose": "^8.0.3",
+    "multer": "^1.4.5-lts.2",
+    "socket.io": "^4.7.2",
+    "uuid": "^9.0.1",
+    "nodemailer": "^6.9.16"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
